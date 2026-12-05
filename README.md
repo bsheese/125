@@ -15,7 +15,7 @@ Course materials for CS/DS 125 at Illinois Wesleyan University, taught by Brad S
 | [07_dataframes](07_dataframes/) | 7, 10 | DataFrames: first look, selecting rows, spotting problems, groups and crosstabs, with optional older exercises numbered 07.9.x |
 | [08_data_vis](08_data_vis/) | 8, 9 | Choosing and reading charts: categories, one numeric column, comparing groups, two numeric columns, change over time, and fixing misleading charts |
 | [data](data/) | | Datasets for module 08, with their origins |
-| [pair_activities](pair_activities/) | | Notebooks for the in-class pair activities in modules 06 to 08 |
+| [pair_activities](pair_activities/) | | Notebooks for the in-class pair activities: P1 to P6 for modules 06 to 08 (Fall 2026), and M1a to M2e for snakebear chapters 2 and 3 (Spring 2027) |
 
 Most notebooks are exercises: the student makes a copy in Drive and fills in the code cells. A few are reading-response discussion notebooks (`*_Reading_Discussion`) or in-class tutorials. Optional challenge notebooks have `Challenge` in the name.
 
